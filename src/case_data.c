@@ -195,7 +195,7 @@ void InvestigationSetScriptSectionAndFlag(u32 section, u32 flagId) // Set_event
     PauseBGM();
 } 
 
-void sub_8002CF0(u32 section, u32 flagId) // Set_event2, Unused
+void unused_InvestigationSetScriptSectionAndFlag2(u32 section, u32 flagId) // Set_event2, Unused
 {
     struct OamAttrs * sprite = &gOamObjects[OAM_IDX_INVESTIGATION_ACTIONS];
     u32 i = 0;
