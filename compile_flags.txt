@@ -1,0 +1,8 @@
+-I
+tools/agbcc
+-I
+tools/agbcc/include
+-iquote
+include
+-target
+arm-none-eabi

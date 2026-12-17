@@ -1,7 +1,5 @@
 #include "global.h"
 #include "background.h"
-#include "ewram.h"
-#include "script.h"
 #include "sound.h"
 #include "graphics.h"
 #include "constants/songs.h"

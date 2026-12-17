@@ -6,7 +6,6 @@
 #include "background.h"
 #include "investigation.h"
 #include "graphics.h"
-#include "constants/script.h"
 #include "constants/process.h"
 #include "constants/oam_allocations.h"
 

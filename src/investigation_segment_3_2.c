@@ -3,7 +3,6 @@
 #include "case_data.h"
 #include "investigation.h"
 #include "sound.h"
-#include "animation.h"
 #include "constants/persons.h"
 #include "constants/songs.h"
 #include "constants/animation_offsets.h"

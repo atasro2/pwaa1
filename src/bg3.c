@@ -3,7 +3,6 @@
 #include "ewram.h"
 #include "animation.h"
 #include "utils.h"
-#include "constants/bg.h"
 
 #include "data/background.h"
 

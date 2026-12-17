@@ -5,7 +5,6 @@
 #include "agb_sram.h"
 #include "save.h"
 #include "graphics.h"
-#include "constants/script.h"
 #include "constants/songs.h"
 #include "constants/process.h"
 #include "constants/oam_allocations.h"

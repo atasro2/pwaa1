@@ -1,9 +1,6 @@
 #include "global.h"
 #include "main.h"
 #include "utils.h"
-#include "animation.h"
-#include "sound.h"
-#include "background.h"
 
 // Values of sin(x*(π/128)) as Q8.8 fixed-point numbers from x = 0 to x = 319
 const s16 gSineTable[256+64] =

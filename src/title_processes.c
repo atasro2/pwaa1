@@ -2,7 +2,6 @@
 #include "background.h"
 #include "ewram.h"
 #include "script.h"
-#include "utils.h"
 #include "save.h"
 #include "sound.h"
 #include "graphics.h"

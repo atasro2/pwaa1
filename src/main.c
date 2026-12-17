@@ -3,7 +3,6 @@
 #include "animation.h"
 #include "sound.h"
 #include "m4a.h"
-#include "ewram.h"
 #include "utils.h"
 #include "script.h"
 #include "background.h"

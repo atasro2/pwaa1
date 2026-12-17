@@ -4,7 +4,6 @@
 #include "sound.h"
 #include "ewram.h"
 #include "graphics.h"
-#include "constants/script.h"
 #include "constants/songs.h"
 #include "constants/process.h"
 #include "constants/oam_allocations.h"
