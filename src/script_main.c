@@ -4,7 +4,6 @@
 #include "sound.h"
 #include "ewram.h"
 #include "graphics.h"
-#include "constants/script.h"
 #include "constants/songs.h"
 #include "constants/process.h"
 #include "constants/oam_allocations.h"
@@ -175,7 +174,7 @@ void InitScriptSection(struct ScriptContext *scriptCtx)
     scriptCtx->textY = 0;
     if (!(gMain.process[GAME_PROCESS] == INVESTIGATION_PROCESS && gMain.process[GAME_PROCESS_STATE] == INVESTIGATION_TALK))
         scriptCtx->textSkip = 0;
-    scriptCtx->unk15 = 0;
+    scriptCtx->unused15 = 0;
     scriptCtx->paragraphSkipDelayCounter = 8;
     scriptCtx->soundCueSkip = 1;
     scriptCtx->currentSoundCue = 0;

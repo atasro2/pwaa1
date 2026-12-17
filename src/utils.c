@@ -1,9 +1,6 @@
 #include "global.h"
 #include "main.h"
 #include "utils.h"
-#include "animation.h"
-#include "sound.h"
-#include "background.h"
 
 // Values of sin(x*(π/128)) as Q8.8 fixed-point numbers from x = 0 to x = 319
 const s16 gSineTable[256+64] =
@@ -417,14 +414,14 @@ union s32asBitfields
 u8 Random()
 {
     struct Main * main = &gMain;
-    union s32asBitfields unk0;
-    union s32asBitfields unk1;
-    unk0.shorts.low = (s16)main->rngSeed;
-    unk1.shorts.low = (s16)main->rngSeed * 3;
-    unk0.bytes.low += (u8)unk1.bytes.high;
-    unk0.bytes.high = unk1.bytes.high;
-    main->rngSeed = unk0.w;
-    return unk0.w;
+    union s32asBitfields val0;
+    union s32asBitfields val1;
+    val0.shorts.low = (s16)main->rngSeed;
+    val1.shorts.low = (s16)main->rngSeed * 3;
+    val0.bytes.low += (u8)val1.bytes.high;
+    val0.bytes.high = val1.bytes.high;
+    main->rngSeed = val0.w;
+    return val0.w;
 }
 
 u32 * gFlagPtrs[] = {
@@ -461,7 +458,7 @@ bool32 GetFlag(u32 flagType, u32 id)
 
 // unreferenced // bm_rotate ?
 
-void sub_8002BF8(s16 scale)
+void unused_rotate(s16 scale)
 {
     struct IORegisters * ioRegsp = &gIORegisters;
     ioRegsp->lcd_bg2pa = fix_mul(_Cos(0), scale);

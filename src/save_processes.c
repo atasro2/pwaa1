@@ -1,7 +1,6 @@
 #include "global.h"
 #include "save.h"
 #include "animation.h"
-#include "ewram.h"
 #include "script.h"
 #include "background.h"
 #include "sound.h"
@@ -11,7 +10,6 @@
 #include "court_record.h"
 #include "investigation.h"
 #include "graphics.h"
-#include "constants/script.h"
 #include "constants/songs.h"
 #include "constants/process.h"
 #include "constants/oam_allocations.h"
@@ -429,7 +427,7 @@ void SaveGameExitSaveScreen(struct Main *main)
     main->Bg256_scroll_y = gSaveDataBuffer.main.Bg256_scroll_y;
     main->Bg256_pos_x = gSaveDataBuffer.main.Bg256_pos_x;
     main->Bg256_pos_y = gSaveDataBuffer.main.Bg256_pos_y;
-    main->unk38 = gSaveDataBuffer.main.unk38;
+    main->unused38 = gSaveDataBuffer.main.unused38;
     main->Bg256_dir = gSaveDataBuffer.main.Bg256_dir;
     main->horizontolBGScrollSpeed = gSaveDataBuffer.main.horizontolBGScrollSpeed;
     main->verticalBGScrollSpeed = gSaveDataBuffer.main.verticalBGScrollSpeed;

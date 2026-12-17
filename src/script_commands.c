@@ -5,13 +5,10 @@
 #include "sound.h"
 #include "utils.h"
 #include "m4a.h"
-#include "ewram.h"
 #include "background.h"
 #include "investigation.h"
 #include "court_record.h"
 #include "graphics.h"
-#include "constants/bg.h"
-#include "constants/script.h"
 #include "constants/songs.h"
 #include "constants/process.h"
 #include "constants/oam_allocations.h"
@@ -413,7 +410,7 @@ bool32 Command0B(struct ScriptContext * scriptCtx)
 
 bool32 Command0C(struct ScriptContext * scriptCtx)
 {
-    if(!gMain.blendMode != 0 && scriptCtx->textSkip > 1)
+    if((!gMain.blendMode) != 0 && scriptCtx->textSkip > 1)
     {
         scriptCtx->scriptPtr++;
         scriptCtx->waitTimer = *scriptCtx->scriptPtr;
