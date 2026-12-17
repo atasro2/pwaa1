@@ -654,7 +654,7 @@ void ContinueSaveProcess(struct Main * main) {
             break;
         case 3: // 9C14
             if (gScriptContext.flags & 8) {
-                if (main->saveContinueFlags & 1 && gJoypad.pressedKeys & 0xC0) {
+                if (main->saveContinueFlags & 1 && gJoypad.pressedKeys & (DPAD_UP | DPAD_DOWN)) {
                     PlaySE(SE000_MENU_CHANGE);
                     main->selectedButton ^= 1;
                 } else /* 9C50 */ if (gJoypad.pressedKeys & 1) {
